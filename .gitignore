@@ -1,0 +1,26 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+credentials/client_secrets.json
+credentials/youtube_token.json
+
+# Generated files
+output/
+data/*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+#landing
+landing/static/videos/
+
+#background_videos
+background_videos/
+
+

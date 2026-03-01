@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Shorts Engine — Autonomous Short-Form Video Pipeline</title>
+  <link rel="stylesheet" href="/landing-static/landing.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ───────── NAV ───────── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">AI Shorts Engine</span>
+      </a>
+      <div class="nav-links">
+        <a href="#showcase">Showcase</a>
+        <a href="#features">Features</a>
+        <a href="/about">About</a>
+        <a href="/dashboard" class="nav-cta">Dashboard</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <span class="hero-badge">Fully Autonomous Pipeline</span>
+        <h1 class="hero-title">
+          Turn <span class="gradient-text">Trending Topics</span> into
+          Viral Shorts — on Autopilot
+        </h1>
+        <p class="hero-sub">
+          AI-powered research, scripting, voice-over, editing, and upload.
+          One engine, zero manual work. Just hit start.
+        </p>
+        <div class="hero-actions">
+          <a href="/dashboard" class="btn btn-primary">
+            <span class="btn-glow"></span>
+            Get Started
+          </a>
+          <a href="#showcase" class="btn btn-ghost">Watch Demo</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">AI Agents</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">Autonomous</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">60s</span>
+            <span class="stat-label">Per Short</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <img src="/landing-static/hero-image.png" alt="AI Shorts Engine preview" class="hero-image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── SHOWCASE (4 auto-playing reels) ───────── -->
+  <section class="showcase" id="showcase">
+    <div class="section-header">
+      <span class="section-badge">Output Samples</span>
+      <h2 class="section-title">See What the Engine Creates</h2>
+      <p class="section-sub">Fully generated — script, voice, captions, background — zero human editing.</p>
+    </div>
+    <div class="reels-row">
+      <div class="reel-card">
+        <video src="/landing-static/videos/reel1.mp4" autoplay muted loop playsinline></video>
+      </div>
+      <div class="reel-card">
+        <video src="/landing-static/videos/reel2.mp4" autoplay muted loop playsinline></video>
+      </div>
+      <div class="reel-card">
+        <video src="/landing-static/videos/reel3.mp4" autoplay muted loop playsinline></video>
+      </div>
+      <div class="reel-card">
+        <video src="/landing-static/videos/reel4.mp4" autoplay muted loop playsinline></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FEATURES ───────── -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <span class="section-badge">Core Capabilities</span>
+      <h2 class="section-title">Built for Scale, Designed for Virality</h2>
+      <p class="section-sub">Three pillars that make this engine different from anything else.</p>
+    </div>
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2a4 4 0 0 1 4 4v1a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V6a4 4 0 0 1 4-4Z"/>
+            <path d="M20 21v-2a4 4 0 0 0-3-3.87M4 21v-2a4 4 0 0 1 3-3.87"/>
+            <circle cx="12" cy="14" r="3"/>
+            <path d="M12 17v4"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">10-Agent Autonomous Pipeline</h3>
+        <p class="feature-desc">
+          Research, Script, Hook, Voice, Caption, Background, Composer, Upload, Analytics, Strategy — each
+          agent handles one job and passes context to the next. Fully orchestrated, zero intervention.
+        </p>
+        <div class="feature-tags">
+          <span>ResearchAgent</span><span>ScriptAgent</span><span>ComposerAgent</span>
+        </div>
+      </div>
+
+      <div class="feature-card featured">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8Z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Trend-Driven Auto Queue</h3>
+        <p class="feature-desc">
+          The ResearchAgent scans trending topics across niches via DuckDuckGo, reasons about diversity
+          (mode, background, niche), and fills a smart priority queue — so the engine never stops producing.
+        </p>
+        <div class="feature-tags">
+          <span>Auto-Research</span><span>Priority Queue</span><span>Trend Search</span>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <path d="M8 21h8M12 17v4"/>
+            <path d="m10 9 4 2-4 2V9Z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Dual Mode — AI + Clip</h3>
+        <p class="feature-desc">
+          AI mode generates scripts from scratch with game footage backgrounds and word-highlight captions.
+          Clip mode downloads trending YouTube videos, crops to 9:16, and burns subtitles — all automatic.
+        </p>
+        <div class="feature-tags">
+          <span>AI Script</span><span>YouTube Clips</span><span>Auto Captions</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">⚡ AI Shorts Engine</span>
+      <span class="footer-copy">&copy; 2026 — Autonomous Short-Form Video Pipeline</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>

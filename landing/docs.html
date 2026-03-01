@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About & Documentation — AI Shorts Engine</title>
+  <link rel="stylesheet" href="/landing-static/docs.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ───────── HEADER ───────── -->
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a href="/" class="docs-logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">AI Shorts Engine</span>
+      </a>
+      <nav class="docs-nav">
+        <a href="/">Home</a>
+        <a href="/about" class="active">About</a>
+        <span class="docs-version">v1.0</span>
+        <a href="/dashboard" class="docs-cta">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <!-- ───────── LEFT SIDEBAR ───────── -->
+    <aside class="docs-sidebar">
+      <nav class="sidebar-nav">
+        <div class="sidebar-section">
+          <button class="sidebar-toggle" aria-expanded="true">
+            <span>Introduction</span>
+            <svg width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+          <ul>
+            <li><a href="#installation" class="active">Installation Guide</a></li>
+            <li><a href="#quickstart">Quick Start</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <button class="sidebar-toggle" aria-expanded="true">
+            <span>About AI Shorts Engine</span>
+            <svg width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+          <ul>
+            <li><a href="#what-is">What is AI Shorts Engine?</a></li>
+            <li><a href="#content-modes">AI Mode & Clip Mode</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <button class="sidebar-toggle" aria-expanded="true">
+            <span>Architecture</span>
+            <svg width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+          <ul>
+            <li><a href="#orchestrator">Master Orchestrator</a></li>
+            <li><a href="#agents">Agents</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <button class="sidebar-toggle" aria-expanded="true">
+            <span>How to Use</span>
+            <svg width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+          <ul>
+            <li><a href="#generate">Generate Page</a></li>
+            <li><a href="#dashboard">Dashboard & Agents</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <button class="sidebar-toggle" aria-expanded="true">
+            <span>Configuration</span>
+            <svg width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+          </button>
+          <ul>
+            <li><a href="#api-keys">API Keys & Assets</a></li>
+            <li><a href="#tech-stack">Tech Stack</a></li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- ───────── MAIN CONTENT ───────── -->
+    <main class="docs-main">
+      <div class="docs-content">
+        <nav class="breadcrumb">
+          <a href="/">🏠 Home</a>
+          <span class="sep">›</span>
+          <a href="/about">About</a>
+          <span class="sep">›</span>
+          <span class="current">Installation Guide</span>
+        </nav>
+
+        <h1 class="docs-title">Launching Your AI Shorts Engine</h1>
+        <p class="docs-lead">
+          The AI Shorts Engine is an autonomous pipeline that generates YouTube Shorts and Instagram Reels.
+          This guide covers setup, configuration, and usage. Key dependencies include Python, FFmpeg, and ImageMagick.
+        </p>
+
+        <!-- ─── Installation ─── -->
+        <section id="installation" class="docs-section">
+          <h2>Before You Begin</h2>
+          <p>Ensure you have the following installed before running the AI Shorts Engine:</p>
+          <ul>
+            <li><strong>Python 3.10+</strong></li>
+            <li><strong>pip</strong> (Python package installer)</li>
+            <li><strong>FFmpeg</strong> (essential for video/audio processing)</li>
+            <li><strong>ImageMagick</strong> (for caption rendering)</li>
+          </ul>
+
+          <h2>Installation Process</h2>
+          <p>Clone the repository and install dependencies:</p>
+          <div class="tabs">
+            <button class="tab active" data-tab="windows">Windows</button>
+            <button class="tab" data-tab="macos">macOS</button>
+            <button class="tab" data-tab="linux">Ubuntu/Debian</button>
+          </div>
+
+          <div class="tab-content active" id="tab-windows">
+            <h3>Step 1: Install FFmpeg</h3>
+            <p>Download FFmpeg from <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">ffmpeg.org</a> or use winget:</p>
+            <pre><code>winget install FFmpeg</code></pre>
+            <h3>Step 2: Install Python Dependencies</h3>
+            <pre><code>cd ai_shorts_engine
+pip install -r requirements.txt</code></pre>
+            <h3>Step 3: Configure .env</h3>
+            <p>Copy <code>.env.example</code> to <code>.env</code> and add your API keys (Gemini, Groq, YouTube).</p>
+          </div>
+          <div class="tab-content" id="tab-macos">
+            <h3>Step 1: Install FFmpeg</h3>
+            <pre><code>brew install ffmpeg</code></pre>
+            <h3>Step 2: Install Python Dependencies</h3>
+            <pre><code>cd ai_shorts_engine
+pip install -r requirements.txt</code></pre>
+          </div>
+          <div class="tab-content" id="tab-linux">
+            <h3>Step 1: Install FFmpeg</h3>
+            <pre><code>sudo apt update
+sudo apt install ffmpeg</code></pre>
+            <h3>Step 2: Install Python Dependencies</h3>
+            <pre><code>cd ai_shorts_engine
+pip install -r requirements.txt</code></pre>
+          </div>
+        </section>
+
+        <!-- ─── Quick Start ─── -->
+        <section id="quickstart" class="docs-section">
+          <h2>Quick Start</h2>
+          <p>Start the server:</p>
+          <pre><code>uvicorn main:app --reload --host 0.0.0.0 --port 8000</code></pre>
+          <p>Open <a href="http://localhost:8000">http://localhost:8000</a> for the landing page, or <a href="/dashboard">/dashboard</a> for the control panel. Enable shuffle and let the ResearchAgent fill the queue — videos will render automatically.</p>
+        </section>
+
+        <!-- ─── What is ─── -->
+        <section id="what-is" class="docs-section">
+          <h2>What is AI Shorts Engine?</h2>
+          <p>An autonomous, agent-based platform that generates and manages YouTube Shorts / Instagram Reels at scale. It unifies two workflows into a single intelligent pipeline with 10+ AI agents working in sequence.</p>
+        </section>
+
+        <!-- ─── Content Modes ─── -->
+        <section id="content-modes" class="docs-section">
+          <h2>AI Mode & Clip Mode</h2>
+          <div class="mode-cards">
+            <div class="mode-card">
+              <h3>AI Mode</h3>
+              <p>Enter a topic → AI generates script, voice narration, captions, gameplay background, and a polished short with subscribe overlay. Full automation from idea to upload.</p>
+            </div>
+            <div class="mode-card">
+              <h3>Clip Mode</h3>
+              <p>Paste a YouTube URL → AI downloads, transcribes, finds the best 30–40s hook segment, crops to 9:16, adds captions, and uploads. Ideal for repurposing long-form content.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ─── Architecture ─── -->
+        <section id="orchestrator" class="docs-section">
+          <h2>Master Orchestrator</h2>
+          <p>The central controller that routes requests, manages the agent lifecycle, and coordinates the queue. Handles user submissions (priority 100) and auto-research items (priority 10).</p>
+        </section>
+
+        <section id="agents" class="docs-section">
+          <h2>Agents</h2>
+          <div class="arch-list">
+            <div class="arch-item"><span class="arch-label">ScriptAgent</span><span class="arch-desc">Duration-targeted scripts via Gemini/Groq</span></div>
+            <div class="arch-item"><span class="arch-label">HookAgent</span><span class="arch-desc">Optimizes opening hook for retention</span></div>
+            <div class="arch-item"><span class="arch-label">VoiceAgent</span><span class="arch-desc">Edge-TTS narration with word-level timings</span></div>
+            <div class="arch-item"><span class="arch-label">CaptionAgent</span><span class="arch-desc">Pink-to-yellow highlight captions</span></div>
+            <div class="arch-item"><span class="arch-label">BackgroundAgent</span><span class="arch-desc">Selects gameplay footage</span></div>
+            <div class="arch-item"><span class="arch-label">ComposerAgent</span><span class="arch-desc">9:16 composition with green-screen outro</span></div>
+            <div class="arch-item"><span class="arch-label">UploadAgent</span><span class="arch-desc">YouTube API v3 upload</span></div>
+            <div class="arch-item"><span class="arch-label">ResearchAgent</span><span class="arch-desc">Auto-discovers trending topics, plans queue</span></div>
+            <div class="arch-item"><span class="arch-label">AnalyticsAgent</span><span class="arch-desc">Collects view/like/retention data</span></div>
+            <div class="arch-item"><span class="arch-label">StrategyAgent</span><span class="arch-desc">Adjusts settings based on performance</span></div>
+          </div>
+        </section>
+
+        <!-- ─── How to Use ─── -->
+        <section id="generate" class="docs-section">
+          <h2>Generate Page</h2>
+          <p>Pick AI or Clip mode, fill in the details, and hit Generate. Your request joins the queue with priority 100 (user) so it runs ahead of auto-generated items. AI mode: choose topic, duration, background, and niche. Clip mode: paste a YouTube URL.</p>
+        </section>
+
+        <section id="dashboard" class="docs-section">
+          <h2>Dashboard & Agents</h2>
+          <ul>
+            <li><strong>Dashboard</strong> — Monitor queue, recent videos, timers, and settings.</li>
+            <li><strong>Agents</strong> — Watch agent status in real time and review live logs.</li>
+            <li><strong>Instructions</strong> — Quick buttons to change niche, hook style, caption style, or background on the fly.</li>
+          </ul>
+        </section>
+
+        <!-- ─── Configuration ─── -->
+        <section id="api-keys" class="docs-section">
+          <h2>API Keys & Assets</h2>
+          <p>Set these in <code>.env</code>:</p>
+          <ul>
+            <li><code>GEMINI_API_KEY</code> — Google Gemini for scripts</li>
+            <li><code>GROQ_API_KEY</code> — Groq as fallback LLM</li>
+            <li><code>YOUTUBE_CLIENT_SECRETS</code> — Path to OAuth client secrets for upload</li>
+          </ul>
+          <p>Place background videos in <code>background_videos/</code> and the subscribe outro template as <code>follow for more.mp4</code> or <code>follow_for_more.mp4</code>.</p>
+        </section>
+
+        <section id="tech-stack" class="docs-section">
+          <h2>Tech Stack</h2>
+          <div class="tech-badges">
+            <span>Python</span><span>FastAPI</span><span>MoviePy</span><span>Edge-TTS</span><span>OpenAI Whisper</span><span>Google Gemini</span><span>Groq</span><span>yt-dlp</span><span>Pillow</span><span>SQLite</span><span>APScheduler</span><span>YouTube API v3</span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ───────── RIGHT TOC ───────── -->
+    <aside class="docs-toc">
+      <div class="toc-sticky">
+        <h3 class="toc-title">On this page</h3>
+        <nav class="toc-nav" id="toc-nav">
+          <a href="#installation">Installation Guide</a>
+          <a href="#quickstart">Quick Start</a>
+          <a href="#what-is">What is AI Shorts Engine?</a>
+          <a href="#content-modes">AI Mode & Clip Mode</a>
+          <a href="#orchestrator">Master Orchestrator</a>
+          <a href="#agents">Agents</a>
+          <a href="#generate">Generate Page</a>
+          <a href="#dashboard">Dashboard & Agents</a>
+          <a href="#api-keys">API Keys & Assets</a>
+          <a href="#tech-stack">Tech Stack</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    document.querySelectorAll('.sidebar-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', !expanded);
+        const ul = btn.nextElementSibling;
+        if (ul) ul.classList.toggle('collapsed', expanded);
+      });
+    });
+
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        const id = 'tab-' + tab.dataset.tab;
+        document.getElementById(id).classList.add('active');
+      });
+    });
+
+    const sections = document.querySelectorAll('.docs-section');
+    const tocLinks = document.querySelectorAll('.toc-nav a');
+    const sidebarLinks = document.querySelectorAll('.sidebar-nav a[href^="#"]');
+
+    function setActive(hash) {
+      tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === hash));
+      sidebarLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === hash));
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) setActive('#' + entry.target.id);
+      });
+    }, { rootMargin: '-80px 0px -60% 0px', threshold: 0 });
+
+    sections.forEach(s => { if (s.id) observer.observe(s); });
+    const hash = window.location.hash;
+    if (hash) setActive(hash);
+  </script>
+</body>
+</html>

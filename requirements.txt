@@ -1,0 +1,45 @@
+# AI Shorts Engine — Dependencies
+
+# Web framework
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+
+# Database
+aiosqlite
+
+# Scheduler
+APScheduler
+
+# LLM Providers
+google-generativeai
+groq
+
+# YouTube API
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+
+# Video processing
+moviepy
+Pillow
+numpy
+
+# Audio / TTS
+edge-tts
+openai-whisper
+
+# Video download
+yt-dlp
+
+# Search
+duckduckgo-search
+
+# Config
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP
+httpx
